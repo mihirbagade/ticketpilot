@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="958" viewBox="0 0 720 958" role="img" aria-label="Running a ticket: fetch from Jira and the stage menu">
+  <title>Running a ticket: fetch from Jira and the stage menu</title>
+  <rect width="720" height="958" rx="10" fill="#300A24"/>
+  <rect width="720" height="38" rx="10" fill="#2C2C2C"/>
+  <rect y="28" width="720" height="10" fill="#2C2C2C"/>
+  <text x="360" y="24" text-anchor="middle" font-family="Ubuntu, Cantarell, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700" fill="#F0F0F0">alex@ubuntu: ~/Workspace</text>
+  <circle cx="638" cy="19" r="9" fill="#3C3C3C"/><text x="638" y="23" text-anchor="middle" font-family="Arial" font-size="12" fill="#ddd">–</text>
+  <circle cx="666" cy="19" r="9" fill="#3C3C3C"/><rect x="662" y="15" width="8" height="8" fill="none" stroke="#ddd" stroke-width="1.2"/>
+  <circle cx="694" cy="19" r="9" fill="#E95420"/><text x="694" y="23" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff">✕</text>
+  <g font-family="'Ubuntu Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#EEEEEC">
+  <text x="24" y="60" xml:space="preserve"><tspan fill="#8AE234">alex@ubuntu</tspan>:<tspan fill="#729FCF">~/Workspace</tspan>$ bash ticket-agent/ticket-flow.sh FE ABC-123 my-frontend</text>
+  <text x="24" y="80" xml:space="preserve"></text>
+  <text x="24" y="100" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="120" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">  TICKET WORK FLOW AGENT</tspan></text>
+  <text x="24" y="140" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">  Jira ticket &gt; analysis &gt; implementation &gt; unit tests &gt; code review</tspan></text>
+  <text x="24" y="160" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="180" xml:space="preserve">[10:02:11] [1/3] Checking inputs and files</text>
+  <text x="24" y="200" xml:space="preserve">[10:02:11]       Operating system: Linux (x86_64)</text>
+  <text x="24" y="220" xml:space="preserve">[10:02:12]       Ticket : ABC-123</text>
+  <text x="24" y="240" xml:space="preserve">[10:02:12]       Project: /home/alex/Workspace/my-frontend</text>
+  <text x="24" y="260" xml:space="preserve">[10:02:12]       Category: FE (frontend)</text>
+  <text x="24" y="280" xml:space="preserve">[10:02:12] [2/3] Preparing the ticket folder</text>
+  <text x="24" y="300" xml:space="preserve">[10:02:12]       Ticket files are kept in ticket-agent/workspace/my-frontend</text>
+  <text x="24" y="320" xml:space="preserve">[10:02:12]       Git ignores coverage/ on this machine</text>
+  <text x="24" y="340" xml:space="preserve">[10:02:12]       Node in your shell, used for builds and tests: v22.12.0</text>
+  <text x="24" y="360" xml:space="preserve">[10:02:13] [3/3] Fetching ABC-123 from Jira</text>
+  <text x="24" y="380" xml:space="preserve">[10:02:13]       Reading ABC-123 through the Jira MCP server "atlassian"...</text>
+  <text x="24" y="400" xml:space="preserve">[10:02:31]       Fetch done: 64 lines in 18s</text>
+  <text x="24" y="420" xml:space="preserve">[10:02:31]       Ticket folder: ticket-agent/workspace/my-frontend/ABC-123</text>
+  <text x="24" y="440" xml:space="preserve">[10:02:31]       Figma links found: 1</text>
+  <text x="24" y="460" xml:space="preserve">[10:02:31]         https://www.figma.com/design/AbC123/Checkout?node-id=12-34</text>
+  <text x="24" y="480" xml:space="preserve"></text>
+  <text x="24" y="500" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="520" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">  MENU  |  ABC-123  |  FE  |  my-frontend</tspan></text>
+  <text x="24" y="540" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="560" xml:space="preserve">  Folder           : ticket-agent/workspace/my-frontend/ABC-123</text>
+  <text x="24" y="580" xml:space="preserve">  Dependency check : Done</text>
+  <text x="24" y="600" xml:space="preserve">  Impact check     : Done</text>
+  <text x="24" y="620" xml:space="preserve">  Implementation   : Not started</text>
+  <text x="24" y="640" xml:space="preserve">  Unit tests       : Not started</text>
+  <text x="24" y="660" xml:space="preserve">  Code review      : Not started</text>
+  <text x="24" y="680" xml:space="preserve"></text>
+  <text x="24" y="700" xml:space="preserve">  1) Code dependency check (already done)</text>
+  <text x="24" y="720" xml:space="preserve">  2) Impact check (already done)</text>
+  <text x="24" y="740" xml:space="preserve">  3) Implementation</text>
+  <text x="24" y="760" xml:space="preserve">  4) Implementation with unit tests (runs Implementation -&gt; Unit tests)</text>
+  <text x="24" y="780" xml:space="preserve">  5) Unit tests only (runs Implementation -&gt; Unit tests)</text>
+  <text x="24" y="800" xml:space="preserve">  6) Code review (runs Implementation -&gt; Code review)</text>
+  <text x="24" y="820" xml:space="preserve">  7) Reopen a stage</text>
+  <text x="24" y="840" xml:space="preserve">  8) Improvement (small changes by your own prompts)</text>
+  <text x="24" y="860" xml:space="preserve">  9) Project notes (CLAUDE.md and what the agent has learned)</text>
+  <text x="24" y="880" xml:space="preserve">  0) Exit</text>
+  <text x="24" y="900" xml:space="preserve"></text>
+  <text x="24" y="920" xml:space="preserve">Choose an option: <tspan fill="#FFFFFF" font-weight="700">4</tspan></text>
+  </g>
+</svg>

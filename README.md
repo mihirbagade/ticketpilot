@@ -9,6 +9,8 @@ You approve every step.
 - Runs on **Linux, macOS and Windows**.
 - Is a single Bash script with no packages to install.
 
+![How a ticket moves through the agent](docs/images/workflow.svg)
+
 ## What you need
 
 | Need | Notes |
@@ -28,7 +30,12 @@ Windows anyway. WSL works too and counts as Linux.
 
 ## Set up (once)
 
-1. Put the `ticket-agent` folder next to your projects:
+1. Open a terminal in the folder that holds your projects and clone this repository into
+   a folder named `ticket-agent`:
+
+       git clone https://github.com/mihirbagade/ticketpilot.git ticket-agent
+
+   You get this layout:
 
        Workspace/
          ticket-agent/
@@ -43,7 +50,30 @@ Windows anyway. WSL works too and counts as Linux.
 
    The first run creates `Workspace/agent.env` with the default settings, installs Claude
    Code if it is missing, and opens the Claude sign-in if you are not signed in. Fix any
-   `MISSING` line and run `check` again.
+   `MISSING` line and run `check` again. When everything is set up, it prints
+   **Ready. This machine is set up.**
+
+The screenshots below show example output.
+
+### Windows (Git Bash in Windows Terminal)
+
+Open **Git Bash** from the Start menu, or choose it as the profile in Windows Terminal. Do not use
+PowerShell or CMD.
+
+![Installing on Windows with Git Bash](docs/images/install-windows.svg)
+
+### macOS (Terminal)
+
+Install a newer bash once with [Homebrew](https://brew.sh). The script switches to it by itself.
+
+![Installing on macOS](docs/images/install-macos.svg)
+
+### Linux (Ubuntu, Fedora, Debian and others)
+
+`claude mcp list` should show the Jira server as **Connected** after you sign in to it
+(see [Connect Jira](#connect-jira)).
+
+![Installing on Linux](docs/images/install-linux.svg)
 
 ## Connect Jira
 
@@ -132,10 +162,24 @@ Choose a stage in the menu:
 | 8) Improvement | Small changes you ask for yourself |
 | 9) Project notes | Create `CLAUDE.md` or refresh what the agent has learned about the project |
 
+**Step 1: start the ticket.** The agent reads the ticket from Jira, saves it, and shows the
+menu with the state of each stage:
+
+![Running a ticket: fetch from Jira and the stage menu](docs/images/run-ticket.svg)
+
 Any earlier stage that is missing runs first, in the same Claude session. Claude stops only
-for your answers and for permission prompts. Type `/exit` when it says the last phase is
-finished. Then a **SUCCESS** screen with a summary appears, or **NOT FINISHED YET** if work is
-left.
+for your answers and for permission prompts.
+
+**Step 2: approve the plan.** Before it changes any code, Claude shows the plan and waits for
+`approve plan`. It also waits for `approve C1` (with the real ID) before it changes an
+existing condition you gave no instruction about:
+
+![Approving the plan and a condition change inside Claude Code](docs/images/approve-plan.svg)
+
+**Step 3: see the result.** Type `/exit` when Claude says the last phase is finished. A
+**SUCCESS** screen with a summary appears, or **NOT FINISHED YET** if work is left:
+
+![Result screen after a stage is finished](docs/images/result.svg)
 
 | How you leave | What you see |
 |---|---|

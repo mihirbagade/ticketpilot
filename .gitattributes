@@ -4,4 +4,5 @@
 *.sh text eol=lf
 *.md text eol=lf
 *.example text eol=lf
+*.svg text eol=lf
 LICENSE text eol=lf

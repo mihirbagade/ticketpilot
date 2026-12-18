@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="989" height="618" viewBox="0 0 989 618" role="img" aria-label="Installing on Linux">
+  <title>Installing on Linux</title>
+  <rect width="989" height="618" rx="10" fill="#300A24"/>
+  <rect width="989" height="38" rx="10" fill="#2C2C2C"/>
+  <rect y="28" width="989" height="10" fill="#2C2C2C"/>
+  <text x="494.5" y="24" text-anchor="middle" font-family="Ubuntu, Cantarell, 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700" fill="#F0F0F0">alex@ubuntu: ~/Workspace</text>
+  <circle cx="907" cy="19" r="9" fill="#3C3C3C"/><text x="907" y="23" text-anchor="middle" font-family="Arial" font-size="12" fill="#ddd">–</text>
+  <circle cx="935" cy="19" r="9" fill="#3C3C3C"/><rect x="931" y="15" width="8" height="8" fill="none" stroke="#ddd" stroke-width="1.2"/>
+  <circle cx="963" cy="19" r="9" fill="#E95420"/><text x="963" y="23" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff">✕</text>
+  <g font-family="'Ubuntu Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#EEEEEC">
+  <text x="24" y="60" xml:space="preserve"><tspan fill="#8AE234">alex@ubuntu</tspan>:<tspan fill="#729FCF">~/Workspace</tspan>$ git clone https://github.com/mihirbagade/ticketpilot.git ticket-agent</text>
+  <text x="24" y="80" xml:space="preserve">Cloning into 'ticket-agent'...</text>
+  <text x="24" y="100" xml:space="preserve"><tspan fill="#8AE234">alex@ubuntu</tspan>:<tspan fill="#729FCF">~/Workspace</tspan>$ claude mcp add --scope user --transport http atlassian https://mcp.atlassian.com/v2/mcp</text>
+  <text x="24" y="120" xml:space="preserve">Added HTTP MCP server atlassian with URL: https://mcp.atlassian.com/v2/mcp to user config</text>
+  <text x="24" y="140" xml:space="preserve"><tspan fill="#8AE234">alex@ubuntu</tspan>:<tspan fill="#729FCF">~/Workspace</tspan>$ claude mcp list</text>
+  <text x="24" y="160" xml:space="preserve">Checking MCP server health...</text>
+  <text x="24" y="180" xml:space="preserve"></text>
+  <text x="24" y="200" xml:space="preserve">atlassian: https://mcp.atlassian.com/v2/mcp (HTTP) - <tspan fill="#8AE234" font-weight="700">✓ Connected</tspan></text>
+  <text x="24" y="220" xml:space="preserve"><tspan fill="#8AE234">alex@ubuntu</tspan>:<tspan fill="#729FCF">~/Workspace</tspan>$ bash ticket-agent/ticket-flow.sh check</text>
+  <text x="24" y="240" xml:space="preserve"></text>
+  <text x="24" y="260" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="280" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">  TICKET WORK FLOW AGENT</tspan></text>
+  <text x="24" y="300" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">  Jira ticket &gt; analysis &gt; implementation &gt; unit tests &gt; code review</tspan></text>
+  <text x="24" y="320" xml:space="preserve"><tspan fill="#34E2E2" font-weight="700">======================================================================</tspan></text>
+  <text x="24" y="340" xml:space="preserve">[09:41:07]       Operating system: Linux (x86_64)</text>
+  <text x="24" y="360" xml:space="preserve">[09:41:08]       Created agent.env with the default settings.</text>
+  <text x="24" y="380" xml:space="preserve">  [ok     ] Operating system: Linux (x86_64), bash 5.2.21(1)-release</text>
+  <text x="24" y="400" xml:space="preserve">  [ok     ] git</text>
+  <text x="24" y="420" xml:space="preserve">  [ok     ] claude (2.1.0 (Claude Code))</text>
+  <text x="24" y="440" xml:space="preserve">  [ok     ] Jira MCP server "atlassian" is added to Claude Code</text>
+  <text x="24" y="460" xml:space="preserve">  [ok     ] Node.js v22.12.0 (token count and coverage summary)</text>
+  <text x="24" y="480" xml:space="preserve">  [ok     ] Chrome, for frontend unit tests and coverage</text>
+  <text x="24" y="500" xml:space="preserve">  [<tspan fill="#FCE94F">note</tspan>   ] PHP not found. Needed only for backend tickets.</text>
+  <text x="24" y="520" xml:space="preserve">  [ok     ] Shared skills: impact-report</text>
+  <text x="24" y="540" xml:space="preserve">  [<tspan fill="#FCE94F">note</tspan>   ] Connect Figma to Claude if tickets have Figma links (optional).</text>
+  <text x="24" y="560" xml:space="preserve"></text>
+  <text x="24" y="580" xml:space="preserve"><tspan fill="#8AE234" font-weight="700">Ready. This machine is set up.</tspan></text>
+  </g>
+</svg>
