@@ -1,0 +1,25 @@
+# Made on each machine by ticket-flow.sh. Never commit these.
+workspace/
+shared/
+.runtime/
+templates/*.local.md
+
+# Personal settings and anything that may hold a secret
+agent.env
+*.env
+!agent.env.example
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Packages made by "ticket-flow.sh share"
+*.zip
+*.tar.gz
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
